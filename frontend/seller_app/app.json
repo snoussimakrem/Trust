@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "VerifyEscrow Seller",
+    "slug": "verifyescrow-seller",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B0F14"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": false },
+    "android": {}
+  }
+}

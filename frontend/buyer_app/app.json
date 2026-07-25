@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "VerifyEscrow Buyer",
+    "slug": "verifyescrow-buyer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B0F14"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to photograph your delivered item for AI verification.",
+        "NSLocationWhenInUseUsageDescription": "Used to display live courier tracking."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION"]
+    }
+  }
+}

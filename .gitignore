@@ -1,0 +1,31 @@
+# --- Secrets ---
+.env
+.env.local
+**/.env
+# .env.example files are intentionally tracked as templates
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# --- Node / JS ---
+node_modules/
+dist/
+build/
+.expo/
+.expo-shared/
+*.log
+npm-debug.log*
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+.claude/
+
+# --- Docker ---
+*.pid

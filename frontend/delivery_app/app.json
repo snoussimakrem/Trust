@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "VerifyEscrow Delivery",
+    "slug": "verifyescrow-delivery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0B0F14"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to scan the buyer's handoff QR code.",
+        "NSLocationWhenInUseUsageDescription": "Required to confirm handoffs occur at the delivery location and to share live route progress."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "ACCESS_FINE_LOCATION"]
+    }
+  }
+}
